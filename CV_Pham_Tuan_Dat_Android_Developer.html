@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV - Phạm Tuấn Đạt - Mobile Developer (Android &amp; KMP)</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      min-height: 100%;
+      background: #E2E8F0;
+      font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+      color: #1E293B;
+      -webkit-font-smoothing: antialiased;
+      print-color-adjust: exact;
+      -webkit-print-color-adjust: exact;
+    }
+
+    .toolbar {
+      max-width: 210mm;
+      margin: 14px auto 10px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    .btn-print {
+      background: #0284C7;
+      color: #FFFFFF;
+      border: none;
+      border-radius: 6px;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(2, 132, 199, 0.25);
+      transition: background 0.15s ease;
+    }
+
+    .btn-print:hover {
+      background: #0369A1;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      margin: 0 auto 24px;
+      background: #FFFFFF;
+      display: flex;
+      flex-direction: row;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.15);
+    }
+
+    /* Left Column */
+    .sidebar {
+      width: 67mm;
+      height: 297mm;
+      background: #1E293B;
+      color: #F8FAFC;
+      padding: 9.5mm 6.8mm 8.5mm;
+      display: flex;
+      flex-direction: column;
+      gap: 4.5mm;
+      flex-shrink: 0;
+    }
+
+    .avatar-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 0.5mm;
+    }
+
+    .avatar {
+      width: 31mm;
+      height: 31mm;
+      border-radius: 50%;
+      border: 2.5px solid #38BDF8;
+      background: linear-gradient(135deg, #0F172A 0%, #334155 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .avatar-monogram {
+      font-size: 24pt;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #38BDF8;
+      line-height: 1;
+    }
+
+    .side-section {
+      display: flex;
+      flex-direction: column;
+      gap: 2mm;
+    }
+
+    .side-title {
+      font-size: 8.8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.85px;
+      color: #38BDF8;
+      padding-bottom: 1.1mm;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.35);
+    }
+
+    .contact-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8mm;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 2.2mm;
+      font-size: 8pt;
+      line-height: 1.32;
+      color: #E2E8F0;
+      word-break: break-word;
+    }
+
+    .contact-icon {
+      width: 12px;
+      height: 12px;
+      flex-shrink: 0;
+      margin-top: 1.5px;
+      color: #38BDF8;
+    }
+
+    .skill-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.7mm;
+      margin-bottom: 1.5mm;
+    }
+
+    .skill-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .skill-label {
+      font-size: 8pt;
+      font-weight: 700;
+      color: #F8FAFC;
+    }
+
+    .skill-text {
+      font-size: 7.75pt;
+      line-height: 1.36;
+      color: #CBD5E1;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.1mm;
+      margin-top: 0.3mm;
+    }
+
+    .tag {
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      color: #E0F2FE;
+      font-size: 7.1pt;
+      font-weight: 500;
+      padding: 0.5mm 1.55mm;
+      border-radius: 3px;
+      line-height: 1.22;
+    }
+
+    .side-edu-school {
+      font-size: 8.2pt;
+      font-weight: 700;
+      color: #F8FAFC;
+      line-height: 1.3;
+    }
+
+    .side-edu-date {
+      font-size: 7.5pt;
+      font-weight: 600;
+      color: #38BDF8;
+      margin: 0.4mm 0;
+    }
+
+    .side-edu-detail {
+      font-size: 7.8pt;
+      line-height: 1.36;
+      color: #CBD5E1;
+    }
+
+    .side-edu-gpa {
+      color: #7DD3FC;
+      font-weight: 700;
+    }
+
+    .cert-item {
+      font-size: 7.9pt;
+      line-height: 1.38;
+      color: #E2E8F0;
+    }
+
+    .cert-date {
+      font-size: 7.5pt;
+      font-weight: 600;
+      color: #38BDF8;
+      display: block;
+      margin-bottom: 0.3mm;
+    }
+
+    /* Right Column */
+    .main {
+      width: 143mm;
+      height: 297mm;
+      padding: 7.5mm 9.5mm 7mm 9mm;
+      display: flex;
+      flex-direction: column;
+      gap: 2.8mm;
+      background: #FFFFFF;
+    }
+
+    .header {
+      padding-bottom: 2mm;
+      border-bottom: 2px solid #E2E8F0;
+      position: relative;
+    }
+
+    .header::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 34mm;
+      height: 2.5px;
+      background: #0284C7;
+    }
+
+    .name {
+      font-size: 22pt;
+      font-weight: 800;
+      letter-spacing: 0.7px;
+      color: #0F172A;
+      line-height: 1.08;
+      text-transform: uppercase;
+    }
+
+    .role {
+      font-size: 9.8pt;
+      font-weight: 700;
+      letter-spacing: 1.35px;
+      color: #0284C7;
+      margin-top: 1.2mm;
+      text-transform: uppercase;
+    }
+
+    /* Highlight Metrics Strip */
+    .metrics-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2.2mm;
+    }
+
+    .metric-card {
+      background: #F0F9FF;
+      border: 1px solid #BAE6FD;
+      border-radius: 5px;
+      padding: 1.35mm 1.5mm;
+      text-align: center;
+    }
+
+    .metric-value {
+      font-size: 9pt;
+      font-weight: 800;
+      color: #0369A1;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .metric-label {
+      font-size: 6.9pt;
+      font-weight: 600;
+      color: #475569;
+      margin-top: 0.35mm;
+      line-height: 1.2;
+    }
+
+    .section {
+      display: flex;
+      flex-direction: column;
+      gap: 1.45mm;
+    }
+
+    .section-title {
+      font-size: 9.4pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.85px;
+      color: #0F172A;
+      display: flex;
+      align-items: center;
+      gap: 2.2mm;
+    }
+
+    .section-title::before {
+      content: '';
+      width: 3.5px;
+      height: 11px;
+      background: #0284C7;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    .section-title::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: #CBD5E1;
+      margin-left: 1mm;
+    }
+
+    .summary {
+      font-size: 8.15pt;
+      line-height: 1.44;
+      color: #334155;
+      text-align: justify;
+    }
+
+    .exp-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75mm;
+    }
+
+    .exp-item + .exp-item {
+      margin-top: 0.85mm;
+      padding-top: 1.45mm;
+      border-top: 1px dashed #CBD5E1;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 3mm;
+    }
+
+    .company-name {
+      font-size: 9.4pt;
+      font-weight: 700;
+      color: #0F172A;
+    }
+
+    .date-badge {
+      font-size: 7.4pt;
+      font-weight: 600;
+      color: #0369A1;
+      background: #E0F2FE;
+      padding: 0.4mm 2mm;
+      border-radius: 10px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .position {
+      font-size: 8.1pt;
+      font-weight: 600;
+      color: #475569;
+    }
+
+    .bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65mm;
+      margin-top: 0.15mm;
+    }
+
+    .bullet-list li {
+      position: relative;
+      padding-left: 3.1mm;
+      font-size: 7.95pt;
+      line-height: 1.35;
+      color: #334155;
+    }
+
+    .bullet-list li::before {
+      content: '▪';
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: #0284C7;
+      font-size: 7.6pt;
+    }
+
+    .projects-box {
+      margin-top: 0.5mm;
+      background: #F8FAFC;
+      border-left: 2.5px solid #0284C7;
+      border-radius: 0 4px 4px 0;
+      padding: 1.35mm 2.3mm;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85mm;
+    }
+
+    .projects-heading {
+      font-size: 7.4pt;
+      font-weight: 700;
+      color: #0F172A;
+      text-transform: uppercase;
+      letter-spacing: 0.45px;
+    }
+
+    .project-line {
+      font-size: 7.8pt;
+      line-height: 1.35;
+      color: #334155;
+    }
+
+    .project-line strong {
+      color: #0F172A;
+      font-weight: 700;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1mm 3mm;
+    }
+
+    .proj-link {
+      color: #0284C7;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 7.2pt;
+      margin-left: 1mm;
+      white-space: nowrap;
+    }
+
+    .proj-link:hover {
+      text-decoration: underline;
+    }
+
+    .tech-pill {
+      display: inline-block;
+      background: #E0F2FE;
+      color: #0369A1;
+      font-size: 6.8pt;
+      font-weight: 600;
+      padding: 0.15mm 1.3mm;
+      border-radius: 3px;
+      margin-left: 0.8mm;
+      vertical-align: middle;
+    }
+
+    .capstone-box {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-left: 2.5px solid #0284C7;
+      border-radius: 0 4px 4px 0;
+      padding: 1.6mm 2.6mm;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65mm;
+    }
+
+    .capstone-desc {
+      font-size: 7.85pt;
+      line-height: 1.36;
+      color: #334155;
+    }
+
+    .capstone-desc strong {
+      color: #0F172A;
+    }
+
+    @media print {
+      html, body {
+        background: #FFFFFF;
+        width: 210mm;
+        height: 297mm;
+        margin: 0;
+        padding: 0;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .page {
+        margin: 0;
+        box-shadow: none;
+        width: 210mm;
+        height: 297mm;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar no-print">
+    <button class="btn-print" onclick="window.print()">Lưu PDF / In CV</button>
+  </div>
+
+  <div class="page">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <div class="avatar-wrap">
+        <div class="avatar">
+          <img src="avatar.jpg" alt="Phạm Tuấn Đạt">
+        </div>
+      </div>
+
+      <section class="side-section">
+        <h2 class="side-title">Thông tin liên hệ</h2>
+        <ul class="contact-list">
+          <li class="contact-item">
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <span>Nam · 30/04/2003</span>
+          </li>
+          <li class="contact-item">
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>0373 065 642</span>
+          </li>
+          <li class="contact-item">
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>datpham031@gmail.com</span>
+          </li>
+          <li class="contact-item">
+            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Nam Từ Liêm, Hà Nội</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="side-section">
+        <h2 class="side-title">Kỹ năng chuyên môn</h2>
+
+        <div class="skill-group">
+          <div class="skill-label">Ngôn ngữ</div>
+          <div class="tag-list">
+            <span class="tag">Kotlin</span>
+            <span class="tag">Java</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-label">Mobile &amp; UI</div>
+          <div class="tag-list">
+            <span class="tag">Kotlin Multiplatform (KMP)</span>
+            <span class="tag">Jetpack Compose</span>
+            <span class="tag">Compose Multiplatform (Android &amp; iOS)</span>
+            <span class="tag">View System</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-label">Kiến trúc &amp; Async</div>
+          <div class="tag-list">
+            <span class="tag">MVI</span>
+            <span class="tag">MVVM</span>
+            <span class="tag">MVP</span>
+            <span class="tag">MVC</span>
+            <span class="tag">Coroutines</span>
+            <span class="tag">Flow</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-label">Monetization</div>
+          <div class="tag-list">
+            <span class="tag">Hybrid Flow</span>
+            <span class="tag">IAA</span>
+            <span class="tag">IAP</span>
+            <span class="tag">AdMob</span>
+            <span class="tag">AppLovin</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-label">Dữ liệu &amp; Dịch vụ</div>
+          <div class="skill-text">Firebase, Room, Retrofit, OkHttp, SQLite, Google Maps, SQL Server, MongoDB</div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-label">Công cụ &amp; Ngoại ngữ</div>
+          <div class="skill-text">Android Studio, Git / GitHub, IntelliJ IDEA, VS Code, Postman, MongoDB Compass</div>
+          <div class="skill-text" style="margin-top: 0.6mm;">AI Tools: Codex, Antigravity, Claude Code</div>
+          <div class="skill-text" style="margin-top: 0.6mm;">Tiếng Anh: Đọc hiểu tài liệu kỹ thuật</div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-label">Kỹ năng mềm</div>
+          <div class="skill-text">Làm việc nhóm, làm việc độc lập, quản lý công việc hiệu quả</div>
+        </div>
+      </section>
+
+      <section class="side-section">
+        <h2 class="side-title">Học vấn</h2>
+        <div>
+          <div class="side-edu-school">Cao đẳng FPT Polytechnic Hà Nội</div>
+          <div class="side-edu-date">10/2021 – 01/2024</div>
+          <div class="side-edu-detail">
+            Chuyên ngành: Lập trình Mobile<br>
+            <span class="side-edu-gpa">Tốt nghiệp loại Giỏi (GPA: 8.7/10)</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="side-section">
+        <h2 class="side-title">Chứng chỉ</h2>
+        <div class="cert-item">
+          <span class="cert-date">02/2024</span>
+          Chứng chỉ tiếng Anh Top Notch Level 3 — Đại học FPT
+        </div>
+      </section>
+    </aside>
+
+    <!-- Right Main Content -->
+    <main class="main">
+      <header class="header">
+        <h1 class="name">Phạm Tuấn Đạt</h1>
+        <div class="role">Mobile Developer (Android &amp; KMP)</div>
+      </header>
+
+      <div class="metrics-strip">
+        <div class="metric-card">
+          <div class="metric-value">~4 Năm</div>
+          <div class="metric-label">Kinh nghiệm Mobile</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">10+ Apps</div>
+          <div class="metric-label">Google Play</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">KMP &amp; Compose</div>
+          <div class="metric-label">Android &amp; iOS</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">Hybrid · IAA · IAP</div>
+          <div class="metric-label">Luồng Monetization</div>
+        </div>
+      </div>
+
+      <section class="section">
+        <h2 class="section-title">Mục tiêu nghề nghiệp</h2>
+        <p class="summary">
+          Lập trình viên Mobile với gần 4 năm kinh nghiệm phát triển ứng dụng Android và đa nền tảng Kotlin Multiplatform (KMP — Android &amp; iOS). Thế mạnh về Kotlin, Jetpack/Compose Multiplatform, kiến trúc MVVM/MVI và tối ưu luồng monetization (Hybrid, IAA, IAP); hướng tới xây dựng các sản phẩm AI &amp; tiện ích mượt mà, hiệu năng cao và tăng trưởng doanh thu bền vững.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Kinh nghiệm làm việc</h2>
+
+        <article class="exp-item">
+          <div class="item-header">
+            <h3 class="company-name">Công ty Amobear</h3>
+            <span class="date-badge">12/2025 – 12/2026</span>
+          </div>
+          <div class="position">Mobile Developer (Android &amp; KMP)</div>
+          <ul class="bullet-list">
+            <li>Phát triển các sản phẩm ứng dụng AI và tiện ích đa phương tiện trên Android và đa nền tảng Android/iOS (KMP, Compose UI, MVVM/MVI).</li>
+            <li>Bảo trì, nâng cấp tính năng cho các ứng dụng hiện hữu; thiết kế và linh hoạt điều chỉnh luồng monetization (<strong>Hybrid, IAA, IAP</strong>) theo chiến lược kinh doanh của công ty nhằm tối ưu doanh thu và trải nghiệm người dùng.</li>
+            <li>Ứng dụng <strong>AI-Assisted Development</strong> (Codex, Antigravity, Claude Code) trong phát triển tính năng, dựng nhanh prototype và tối ưu code boilerplate cho Compose &amp; KMP, kết hợp kiểm soát chặt kiến trúc (MVVM/MVI) và chất lượng sản phẩm.</li>
+          </ul>
+          <div class="projects-box">
+            <div class="projects-heading">Dự án tiêu biểu</div>
+            <div class="project-line">
+              <strong>Verda: Plant Identify &amp; Cure</strong>
+              <a class="proj-link" href="https://play.google.com/store/apps/details?id=com.plantidentifier.plantchecker.app&hl=vi" target="_blank" rel="noopener">Google Play ↗</a>
+              <span class="tech-pill">Kotlin · Compose UI · MVVM</span><br>
+              Ứng dụng AI nhận diện cây trồng qua ảnh, chẩn đoán bệnh/sâu hại kèm phác đồ phục hồi; tích hợp đo ánh sáng, tính lượng nước, tư vấn AI và nhắc lịch chăm sóc.
+            </div>
+            <div class="project-line">
+              <strong>Glory AI: Video &amp; Photo Editor</strong>
+              <a class="proj-link" href="https://play.google.com/store/apps/details?id=com.glory.aivideo.photoeditor&hl=vi" target="_blank" rel="noopener">Google Play ↗</a>
+              <span class="tech-pill">Kotlin · Compose UI · MVI</span><br>
+              Ứng dụng tạo &amp; chỉnh sửa video/ảnh bằng AI: tạo video từ văn bản/ảnh tĩnh, kho template dựng nhanh, nâng cấp ảnh AI, xóa/thay nền, thêm nhạc và hiệu ứng.
+            </div>
+            <div class="project-line">
+              <strong>Reverse Audio</strong>
+              <a class="proj-link" href="https://play.google.com/store/apps/details?id=com.reverseaudio.voicemagic&hl=vi" target="_blank" rel="noopener">Google Play ↗</a>
+              <a class="proj-link" href="https://apps.apple.com/vn/app/reverse-audio-voice-magic/id6831050715?l=vi" target="_blank" rel="noopener">App Store ↗</a>
+              <span class="tech-pill">Kotlin KMP (Android &amp; iOS) · Compose UI · MVI</span><br>
+              Ứng dụng đa nền tảng đảo ngược âm thanh, video và hiệu ứng biến đổi giọng nói.
+            </div>
+            <div class="project-line">
+              <strong>Pixi AI Image Editor</strong>
+              <span class="tech-pill">Kotlin KMP (Android &amp; iOS) · Compose UI · MVI</span><br>
+              Ứng dụng chỉnh sửa ảnh AI đa nền tảng: tăng cường chất lượng ảnh, đổi kích thước theo khung có sẵn, chỉnh sửa cục bộ theo vùng chỉ định và tạo ảnh theo template.
+            </div>
+          </div>
+        </article>
+
+        <article class="exp-item">
+          <div class="item-header">
+            <h3 class="company-name">Công ty ITSOL</h3>
+            <span class="date-badge">10/2024 – 11/2025</span>
+          </div>
+          <div class="position">Lập trình viên Android</div>
+          <ul class="bullet-list">
+            <li>Phát triển, tối ưu tính năng và phát hành ứng dụng Android lên Google Play; đóng gói thư viện dùng chung cho Ads và In-App Purchase (IAP).</li>
+            <li>Tham gia dự án E-Banking: xử lý luồng định danh eKYC và giao dịch chuyển tiền.</li>
+          </ul>
+          <div class="projects-box">
+            <div class="projects-heading">Dự án tiêu biểu</div>
+            <div class="project-line"><strong>SeaMobile:</strong> Phát triển eKYC, chuyển tiền, đặt xe taxi; xử lý lỗi và bàn giao.</div>
+            <div class="projects-grid">
+              <div class="project-line"><strong>NoizBox:</strong> Điều chỉnh âm thanh; tích hợp Firebase &amp; IAP.</div>
+              <div class="project-line"><strong>Passion Bible:</strong> Xem &amp; đọc Kinh Thánh; Firebase &amp; IAP.</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="exp-item">
+          <div class="item-header">
+            <h3 class="company-name">Công ty Dktech Global</h3>
+            <span class="date-badge">02/2023 – 09/2024</span>
+          </div>
+          <div class="position">Lập trình viên Android</div>
+          <ul class="bullet-list">
+            <li>Xây dựng và phát hành nhiều ứng dụng Android từ giai đoạn khởi tạo bằng Kotlin/Java; làm việc chuyên sâu với Firebase, Ads (AdMob/AppLovin), Room và RESTful API.</li>
+            <li>Nâng tỷ lệ Crash-free trên Firebase từ ~80% lên trên 90%, đồng thời tối ưu hiệu năng và trải nghiệm người dùng.</li>
+          </ul>
+          <div class="projects-box">
+            <div class="projects-heading">Dự án tiêu biểu</div>
+            <div class="projects-grid">
+              <div class="project-line"><strong>Calculator Vault:</strong> Mã hóa &amp; ẩn tệp dưới giao diện máy tính; Ads, Firebase.</div>
+              <div class="project-line"><strong>Fitness App:</strong> Lộ trình bài tập theo kế hoạch; RESTful API, Ads.</div>
+              <div class="project-line"><strong>Image Search:</strong> Tìm ảnh bằng văn bản &amp; hình ảnh; API, Ads.</div>
+              <div class="project-line"><strong>Live HD Wallpaper:</strong> Hình nền động; Ads, API, Firebase.</div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Đồ án tốt nghiệp</h2>
+        <div class="capstone-box">
+          <div class="item-header">
+            <h3 class="company-name" style="font-size: 8.8pt;">Ứng dụng đặt dịch vụ giặt là</h3>
+            <span class="date-badge">09/2023 – 12/2023</span>
+          </div>
+          <div class="capstone-desc">
+            <strong>Android &amp; Back-End Developer (Nhóm 6 người):</strong> Tìm kiếm tiệm giặt gần nhất theo vị trí và đặt dịch vụ; phát triển app Android (Kotlin, MVVM), Back-End (Node.js, Express.js) &amp; hỗ trợ chia việc nhóm ·
+            <a class="proj-link" style="margin-left: 0;" href="https://terabox.com/s/1jcC9-V4UWvGQRMuqrvbZHg" target="_blank" rel="noopener">Demo ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
